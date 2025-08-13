@@ -1,0 +1,29 @@
+use qlsv_d;
+
+select * from subject;
+
+select * from class;
+
+select * from student;
+
+create table studentgrades
+(
+	StudentID CHAR(3),
+    SubjectID CHAR(3),
+    Grades FLOAT,
+    PRIMARY KEY (StudentID, SubjectID)
+);
+-- chỉ có 10 sv có điểm
+-- mỗi sv có điểm so le nhau, có đậu có rớt table
+insert into studentgrades
+values	
+	('T01', 'S01', 7),
+    ('T01','S03', 4),
+-- Trên là sv 'T01' có thi 2 môn và 1 môn rớt
+	('T02','S02',8),
+    ('T02','S01',7),
+    
+
+
+
+
